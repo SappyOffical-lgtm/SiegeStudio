@@ -1,0 +1,38 @@
+# Secrets
+keys.env
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Build and packaging
+build/
+dist/
+*.spec
+*.exe
+*.dll
+
+# Generated or user data
+clips/
+edited/
+failed attempts/
+music_library/
+music_library.json
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+debug_bw.png
+roi_tight.png
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
