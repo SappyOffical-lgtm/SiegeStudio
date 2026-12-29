@@ -83,37 +83,9 @@ The executable is generated under:
 
 ```text
 dist\SiegeStudio\SiegeStudio.exe
-```
+```
 
-When distributing the executable, distribute the complete `dist\SiegeStudio` folder, not only `SiegeStudio.exe`.
+Users should create their own local `keys.env` or environment variable.
+
 
-Do not package `keys.env` into the executable. Users should create their own local `keys.env` or environment variable.
-
-## GitHub Deployment
-
-Commit source code and project assets, but do not commit:
-
-- `keys.env`, `.env`, or any API key
-- `dist/` or `build/`
-- PyInstaller `.spec` files
-- `.exe` files
-- `clips/`, `edited/`, `failed attempts/`, or source recordings
-- `music_library/` or downloaded music
-- `__pycache__/` or `*.pyc`
-- User-specific local paths
-
-You may commit:
-
-- `SeigeStudio.py`
-- `SeigeClipper.py`
-- `SeigeEditor.py`
-- `GUI_background.jpg`
-- `requirements.txt`
-- `README.md`
-- `.gitignore`
-
-For standalone downloads, publish the built `dist\SiegeStudio` folder as a ZIP file through GitHub Releases instead of storing the large package in Git.
-
-## License and Media
-
-Only distribute music, images, fonts, and recordings for which you have the required rights. The GUI background image is an application asset and should be replaced if you do not have permission to distribute it.
+For standalone downloads, visit the release section.
